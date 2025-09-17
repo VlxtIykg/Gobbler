@@ -1,0 +1,18 @@
+### Rust ###
+# Self explanatory
+debug/
+target/
+
+# rustfmt
+**/*.rs.bk
+
+# MSVC
+*.pdb
+
+rust-project.json
+
+**/mutants.out*/
+
+### IDE Specific ###
+## Intellij ##
+.idea/
