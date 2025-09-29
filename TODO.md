@@ -1,0 +1,12 @@
+- [ ] CMAKE build types
+- [ ] CMAKE configuration types
+- [ ] CPack
+- [ ] Create Version Control System
+- [ ] Something something
+- [ ] Connect to Endpoint
+- [ ] Update history (Server)
+- [ ] Read history (Server)
+- [ ] Update history (Client)
+- [ ] Read history (Client)
+- [ ] File archiving system? (Client)
+- [ ] File archiving system? (Server)
